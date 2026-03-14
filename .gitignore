@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+coverage/
+.vitest/
+*.log
+debug-*.txt
+*-output.txt
+.github/prompts/
